@@ -1,0 +1,134 @@
+
+/* Colour Scheme */
+:root {
+  --primary: #3B82F6;
+  --primary-light: #EFF6FF;
+  --secondary: #10B981;
+  --secondary-light: #ECFDF5;
+  --accent: #8B5CF6;
+  --accent-light: #F3F4F6;
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+  --text-light: #9CA3AF;
+  --background-primary: #FFFFFF;
+  --background-secondary: #F9FAFB;
+  --background-accent: #F3F4F6;
+  --border-light: #E5E7EB;
+  --border-medium: #D1D5DB;
+  --success: #10B981;
+  --success-light: #ECFDF5;
+  --warning: #F59E0B;
+  --warning-light: #FFFBEB;
+  --error: #EF4444;
+  --error-light: #FEF2F2;
+}
+
+body {
+  background: var(--background-secondary);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 2rem 1.5rem;
+  background: var(--background-primary);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 rgba(59, 130, 246, 0.07);
+  min-height: 100vh;
+}
+
+.privacy-policy-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.privacy-header {
+  background: var(--primary-light);
+  padding: 2rem 1rem 1.5rem 1rem;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+  border-bottom: 1px solid var(--border-light);
+}
+.privacy-header h1 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.privacy-header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.privacy-content {
+  flex: 1;
+  background: var(--background-primary);
+  padding: 2rem 1.5rem;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 2px 8px 0 rgba(139, 92, 246, 0.03);
+}
+.privacy-content section {
+  margin-bottom: 2.2rem;
+}
+.privacy-content h2 {
+  color: var(--accent);
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.privacy-content h3 {
+  color: var(--secondary);
+  font-size: 1.1rem;
+  margin: 1rem 0 0.3rem 0;
+  font-weight: 500;
+}
+.privacy-content ul {
+  margin: 0.5rem 0 1rem 1.5rem;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+.privacy-content li {
+  margin-bottom: 0.4rem;
+  line-height: 1.6;
+}
+.privacy-content p {
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+.privacy-important {
+  background: var(--accent-light);
+  color: var(--accent);
+  border-left: 4px solid var(--accent);
+  padding: 0.8rem 1rem;
+  margin: 1.2rem 0;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.privacy-footer {
+  text-align: center;
+  padding: 1.2rem 0 0.5rem 0;
+  color: var(--text-light);
+  font-size: 0.98rem;
+  border-top: 1px solid var(--border-light);
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 0.5rem;
+  }
+  .privacy-content {
+    padding: 1rem 0.2rem;
+  }
+  .privacy-header {
+    padding: 1.2rem 0.2rem 1rem 0.2rem;
+  }
+}
